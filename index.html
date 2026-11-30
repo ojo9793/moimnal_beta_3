@@ -4197,13 +4197,12 @@
     editId: null,
     isDuplicate: false,
     typeId: 'lecture',
-    dows: [],
-    title: '',
-    startAmpm: 'AM',
-    startHour: '',
-    startMin: '',
-    endAmpm: 'PM',
-    endHour: '',
+            dows: [],        // 수정·복사 시에도 요일은 미선택 상태로 열림
+        startAmpm: sParts.ampm, // 원래 저장된 시작 오전/오후 유지
+        startHour: sParts.hour12,
+        startMin: sParts.min,
+        endAmpm: eParts.ampm,     // 원래 저장된 종료 오전/오후 유지
+        endHour: eParts.hour12,
     endMin: '',
     color: '',
     startDate: '',
